@@ -1,4 +1,4 @@
-**Principal Applied AI Engineer | Agentic AI, LLM & Production ML Systems**
+**Principal AI Engineer | Agentic AI, LLM & Production ML Systems**
 
 I am an Applied AI engineer and scientist with a Ph.D. in Applied Mathematics and 13+ years of experience building production AI/ML systems across Generative AI, machine learning, optimization, and large-scale applied engineering systems, including work at Microsoft and Intel.
 
