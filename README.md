@@ -5,6 +5,7 @@ I am an Applied AI engineer and scientist with a Ph.D. in Applied Mathematics an
 My current technical focus is on building reliable LLM, Generative AI, and Agentic AI systems - from model architecture, pretraining, and fine-tuning in PyTorch to retrieval, orchestration, inference and serving, evaluation, GPU-aware performance analysis, production reliability, and system optimization.
 
 Founder of [CarnetClair AI Systems](https://carnetclair.com), an applied AI consultancy helping organizations build production-ready AI, machine learning, GenAI, agentic AI, and optimization systems.
+See [CarnetClair on LinkedIn](https://www.linkedin.com/company/carnetclair-ai-systems)
 
 ## Current Focus
 
