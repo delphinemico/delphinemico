@@ -12,7 +12,7 @@ See [CarnetClair on LinkedIn](https://www.linkedin.com/company/carnetclair-ai-sy
 - **Agentic AI systems** - stateful workflows, deterministic routing, bounded agent loops, critique/revision, human approval, checkpointing, and safe side effects
 - **RAG and retrieval** - hybrid semantic + lexical retrieval, grounding, citation validation, and retrieval evaluation
 - **LLM evaluation** - component, trajectory, and end-to-end evaluation; quality, latency, token, and cost tradeoffs
-- **LLM training and adaptation** - PyTorch, transformer architecture, pretraining, fine-tuning
+- **LLM training and adaptation** - PyTorch, transformer architecture, pretraining, fine-tuning, post-training with RL
 - **LLM inference and serving** - vLLM, SGLang, TensorRT-LLM, prefill and decode characterization, KV and prefix caching, latency-throughput tradeoffs, and GPU runtime analysis with NVIDIA Nsight Systems
 - **Production AI/ML systems** - typed interfaces, validation, observability, failure handling, idempotency, and system optimization
 
